@@ -1,0 +1,10 @@
+kagglehub
+numpy
+pandas
+scipy
+matplotlib
+gradio
+jupyter
+nbformat
+nbconvert
+ipykernel
